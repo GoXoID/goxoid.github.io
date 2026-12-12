@@ -1,0 +1,94 @@
+<html>
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Формы2</title>
+        <style>
+            fieldset{
+                
+                background-color: rgb(83, 80, 75);
+                width: 80%;
+                box-sizing: border-box;
+                border: none;
+                padding: 15px 15px 25px;
+                margin: 0 auto;
+            }
+
+            body{
+                background-color: rgb(255, 244, 231);
+            }
+
+            label{
+                display: block;
+                width: 80%;
+                color:rgb(255, 244, 231);
+                margin: 0 auto; 
+            }
+
+            legend{
+                color: rgb(255, 244, 231);
+                font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+                font-weight: bolder;
+                text-shadow: -2px -2px 0 rgb(83, 80, 75);
+                margin: auto;
+                font-size: 28px;
+            }
+
+            .zv{
+                color: rgb(226, 17, 17);
+            }
+
+
+            input{
+                padding: 10px;
+                display: block;
+                width: 100%;         
+                margin-top: 10px; 
+                margin-bottom: 32px;
+                margin-left: auto;
+                margin-right: auto;
+            }
+
+            input[type="checkbox"]{
+                display: inline-block;
+                width: auto; 
+                margin: 0 8px 0 0;
+                accent-color:rgb(76, 175, 80) ;
+            }
+
+            button{
+                display: block;
+                width: 85%;
+                height: 55px;
+                margin: 30px auto 15px;
+                padding: 10 px;
+                border: none;
+                border-radius: 4px;
+                background-color: rgb(76, 175, 80);
+                color: rgb(255, 244, 231);
+                font-size: 15px;
+                font-weight: bold;
+                cursor: pointer;
+                accent-color: rgb(47, 91, 48);
+            }
+        </style>
+    </head>
+    <body>
+        <form>
+            <fieldset>
+                <legend>РЕГИСТРАЦИОННАЯ ФОРМА</legend>
+                <label>Имя<span class="zv">*</span><input  type="text" name="name" placeholder="Иван" title="Это обязательное поле" required pattern="([A-Z][А-Я][а-я][a-z])"></label>
+                <label>Фамилия<span class="zv">*</span><input  type="text" name="surname" placeholder="Петросян" title="Это обязательное поле" required></label>
+                <label>Элетронная почта<span class="zv">*</span><input  type="email" name="email" placeholder="petrosya@mail.ru" title="Это обязательное поле" required></label>
+                <label>Телефон<span class="zv">*</span><input  type="tel" name="num" placeholder="+7-676-6767-67" title="Это обязательное поле" required></label>
+                <label>Дата рождения<input  type="date" name="date" placeholder="дд.мм.гггг"></label>
+                <label>Пароль<span class="zv">*</span><input  type="password" name="password" placeholder="пароль" title="Это обязательное поле" required></label>
+                <label>Подтвердите пароль<span class="zv">*</span><input  type="password" name="password" placeholder="*****" title="Это обязательное поле" required></label>
+                <label><input type="checkbox">Я ознакомлен и согласен с условиями использования<span class="zv">*</span></label>
+                <button type="submit">Зарегистрироваться</button>
+            </fieldset>
+        </form>
+    </body>
+    </html>

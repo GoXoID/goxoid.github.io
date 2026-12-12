@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>флекс2
+  </title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      gap: 1%;
+      margin-top: 5%;
+    }
+    .full{
+      width: 100%;
+      height: 100%;
+      display: flex;
+      justify-content: center;
+      gap: 1%;
+      margin-top: 5%;
+    }
+    .kv {
+      width: 95px;
+      height: 95px;
+    }
+    .k1 {
+      display: flex;
+    }
+    .kv:nth-child(odd)  { background: green; }
+    .kv:nth-child(even) { background: yellow; }
+    .kv:hover { background: red; cursor: pointer; }
+    
+    .k2{
+      position: absolute;
+      bottom: 300px;
+      
+    }
+  </style>
+</head>
+<body>
+  <div class="full">
+    <div class="kv k1"></div>
+    <div class="kv k1"></div>
+    <div class="kv k1"></div>
+    <div class="kv k1"></div>
+    <div class="kv k2"></div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Формы5</title>
+  <style>
+
+    body {
+      background: #f5ebdc; 
+      color: #3b2a50;        
+      padding: 20px;
+    }
+
+    fieldset {
+      width: 35%;
+      border: 2px solid #9a5ea7;
+      background: #fbf5ea;        
+      margin-bottom: 15px;
+      padding: 15px;
+    }
+
+    legend {
+      color: #9a5ea7;
+      font-weight: bold;
+    }
+
+    input, textarea {
+      border: 1px solid #9a5ea7;
+      background: #fff;
+      padding: 4px;
+    }
+
+    button {
+      background: #9a5ea7;
+      color: #fff;
+      border-width: 0;
+      padding: 8px 16px;
+    }
+
+  </style>
+</head>
+<body>
+
+  <form>
+
+    <fieldset>
+      <legend>Форма регистрации</legend>
+      <p>ФИО <input type="text"></p>
+      <p>Email <input type="email"></p>
+      <p>Номер телефона <input type="tel"></p>
+      <p>Дата рождения <input type="date"></p>
+    </fieldset>
+
+    <fieldset>
+      <legend>Параметры доставки</legend>
+      <p>Адрес <textarea rows="4" cols="25"></textarea></p>
+      <p>Почтовый индекс <input type="text"></p>
+    </fieldset>
+
+    <fieldset>
+      <legend>Предпочитаемый способ получения уведомлений</legend>
+      <p><input type="radio" name="notify"> По Email</p>
+      <p><input type="radio" name="notify"> По телефону</p>
+      <p><input type="radio" name="notify"> Не уведомлять меня</p>
+    </fieldset>
+
+    <fieldset>
+      <button type="submit">Отправить данные</button>
+    </fieldset>
+
+  </form>
+
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Формы6</title>
+  <style>
+    body {
+      background: #fbffc1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    form {
+      background: linear-gradient(rgba(58, 60, 20, 0.6), rgba(60, 53, 20, 0.9)), url("imgh.jpg") center/cover;
+      padding: 40px;
+      width: 300px;
+      color: white;
+    }
+    
+
+    h1 {
+      width: 55px;
+      margin: 0 0 25px;
+      border-bottom: 3px solid #e2f01a;
+      display: inline-block;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 8px;
+      font-size: 14px;
+      text-transform: uppercase;
+      color: #ccc;
+    }
+
+    input[type="text"],
+    input[type="password"] {
+      width: 100%;
+      padding: 14px;
+      margin-bottom: 20px;
+      border: none;
+      border-radius: 25px;
+      background: rgba(255, 255, 255, 0.2);
+      box-sizing: border-box;
+      color: white;
+    }
+
+    button {
+      width: 100%;
+      padding: 14px;
+      margin-top: 15px;
+      border: none;
+      border-radius: 25px;
+      background: #e2f01a;
+      color: white;
+      font-size: 15px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <form>
+    <h1>РЕГИСТРАЦИЯ</h1>
+
+    <label>Имя пользователя</label>
+    <input type="text" placeholder="Ваше имя">
+
+    <label>Пароль</label>
+    <input type="password" placeholder="Пароль">
+
+    <input type="checkbox"> Запомнить меня
+
+    <button type="submit">Отправить</button>
+  </form>
+
+</body>
+</html>

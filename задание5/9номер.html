@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>флекс72</title>
+<style>
+
+
+
+  .wrap { position: relative;
+    width: 80%;
+    height: 250px;
+    margin: auto;
+   }
+  .wrap div { position: absolute;
+    width: 100%;
+    height: 100%;
+   }
+
+
+  .l2 { top: 12px;
+    left: 12px;
+    background: #4eca948b;
+    z-index: 0; 
+  }
+
+  .l1 { top: 7px;  
+    left: 7px;  background: #4eca94b9; 
+    z-index: 1;
+  }
+    
+  .front { top: 0; left: 0; 
+  background: #61b88f;  
+  z-index: 2;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="l2"></div>
+    <div class="l1"></div>
+    <div class="front"></div>
+  </div>
+</body>
+</html>
